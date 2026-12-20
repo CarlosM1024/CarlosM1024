@@ -83,13 +83,10 @@ I am a multi-disciplinary engineer dedicated to bridging the gap between mechani
 
 <!--RECENT_ACTIVITY:start-->
 1. ⭐ Starred [cmoralesd/tortubot](https://github.com/cmoralesd/tortubot)<br>
-2. ⬆️ Pushed undefined commit(s) to [CarlosM1024/My_First_Package_ROS2](https://github.com/CarlosM1024/My_First_Package_ROS2)<br>
-3. ⬆️ Pushed undefined commit(s) to [CarlosM1024/My_first_Robot_ROS2](https://github.com/CarlosM1024/My_first_Robot_ROS2)<br>
-4. ⬆️ Pushed undefined commit(s) to [CarlosM1024/My_First_Package_ROS2](https://github.com/CarlosM1024/My_First_Package_ROS2)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Saturday, December 19th, 2026, 4:30:11 PM
+Last Updated: Sunday, December 20th, 2026, 3:38:58 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ---
