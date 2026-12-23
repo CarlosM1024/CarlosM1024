@@ -82,11 +82,14 @@ I am a multi-disciplinary engineer dedicated to bridging the gap between mechani
 ## ⚡ Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [cmoralesd/tortubot](https://github.com/cmoralesd/tortubot)<br>
+1. ⭐ Starred [micro-ROS/micro_ros_arduino](https://github.com/micro-ROS/micro_ros_arduino)<br>
+2. 🔱 Forked [CarlosM1024/articubot_one](https://github.com/CarlosM1024/articubot_one) from [joshnewans/articubot_one](https://github.com/joshnewans/articubot_one)<br>
+3. ⭐ Starred [joshnewans/articubot_one](https://github.com/joshnewans/articubot_one)<br>
+4. ⭐ Starred [cmoralesd/tortubot](https://github.com/cmoralesd/tortubot)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Tuesday, December 22nd, 2026, 6:44:24 PM
+Last Updated: Wednesday, December 23rd, 2026, 4:46:15 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ---
