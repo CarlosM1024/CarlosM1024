@@ -85,11 +85,10 @@ I am a multi-disciplinary engineer dedicated to bridging the gap between mechani
 1. ⭐ Starred [micro-ROS/micro_ros_arduino](https://github.com/micro-ROS/micro_ros_arduino)<br>
 2. 🔱 Forked [CarlosM1024/articubot_one](https://github.com/CarlosM1024/articubot_one) from [joshnewans/articubot_one](https://github.com/joshnewans/articubot_one)<br>
 3. ⭐ Starred [joshnewans/articubot_one](https://github.com/joshnewans/articubot_one)<br>
-4. ⭐ Starred [cmoralesd/tortubot](https://github.com/cmoralesd/tortubot)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Friday, December 25th, 2026, 4:38:15 AM
+Last Updated: Friday, December 25th, 2026, 6:18:19 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ---
